@@ -1,4 +1,4 @@
-# LRSFC
+# LRSFC-Multi-Omics Cancer Subtyping via Joint Low-Rank Representation Learning and Similarity Fusion Clustering
 
 Low-rank representation and similarity fusion clustering for multi-omics data.
 All MATLAB functions are in `main_LRSFC.m`.
